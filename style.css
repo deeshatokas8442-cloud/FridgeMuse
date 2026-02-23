@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.background {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(-45deg, #c7f0db, #a0d8ef, #fbc2eb, #a6c1ee);
+    background-size: 400% 400%;
+    animation: gradientMove 15s ease infinite;
+    z-index: -1;
+}
+
+@keyframes gradientMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+.container {
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(20px);
+    padding: 40px;
+    border-radius: 30px;
+    width: 800px;
+    text-align: center;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.2);
+}
+
+h1 {
+    margin: 0;
+    font-size: 42px;
+}
+
+.tagline {
+    opacity: 0.7;
+    margin-bottom: 20px;
+}
+
+.selection-info {
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.clear-btn {
+    margin-left: 10px;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: #ff7675;
+    color: white;
+    cursor: pointer;
+}
+
+.tabs button {
+    margin: 6px;
+    padding: 8px 14px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    background: white;
+    transition: 0.3s;
+}
+
+.tabs button:hover {
+    background: #6c5ce7;
+    color: white;
+}
+
+.category {
+    display: none;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.ingredients button {
+    margin: 8px;
+    padding: 10px 18px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    background: white;
+}
+
+.ingredients button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.ingredients button.active {
+    background: linear-gradient(45deg,#4facfe,#00f2fe);
+    color: white;
+}
+
+.generate {
+    margin-top: 20px;
+    padding: 12px 30px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(45deg,#00c6ff,#0072ff);
+    color: white;
+    font-size: 16px;
+}
+
+.recipe {
+    margin-top: 25px;
+    animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+    from {opacity:0; transform: translateY(10px);}
+    to {opacity:1; transform: translateY(0);}
+}

@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FridgeMuse 🍃</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <h1>🍃 FridgeMuse</h1>
+    <p class="tagline">Craft magic from your kitchen ✨</p>
+
+    <div class="selection-info">
+        Selected: <span id="count">0</span>
+        <button onclick="clearAll()" class="clear-btn">Clear All</button>
+    </div>
+
+    <!-- CATEGORY TABS -->
+    <div class="tabs">
+        <button onclick="showCategory('veg')">🥕 Veggies</button>
+        <button onclick="showCategory('dairy')">🧀 Dairy</button>
+        <button onclick="showCategory('carbs')">🍞 Carbs</button>
+        <button onclick="showCategory('protein')">🍗 Protein</button>
+        <button onclick="showCategory('extra')">🌶 Extras</button>
+    </div>
+
+    <!-- INGREDIENTS -->
+    <div class="ingredients">
+
+        <div class="category veg">
+            <button onclick="add(this,'Tomato')">🍅 Tomato</button>
+            <button onclick="add(this,'Onion')">🧅 Onion</button>
+            <button onclick="add(this,'Mushroom')">🍄 Mushroom</button>
+            <button onclick="add(this,'Corn')">🌽 Corn</button>
+            <button onclick="add(this,'Spinach')">🥬 Spinach</button>
+            <button onclick="add(this,'Capsicum')">🫑 Capsicum</button>
+            <button onclick="add(this,'Carrot')">🥕 Carrot</button>
+            <button onclick="add(this,'Broccoli')">🥦 Broccoli</button>
+        </div>
+
+        <div class="category dairy">
+            <button onclick="add(this,'Cheese')">🧀 Cheese</button>
+            <button onclick="add(this,'Butter')">🧈 Butter</button>
+            <button onclick="add(this,'Milk')">🥛 Milk</button>
+            <button onclick="add(this,'Cream')">🥣 Cream</button>
+            <button onclick="add(this,'Yogurt')">🍶 Yogurt</button>
+        </div>
+
+        <div class="category carbs">
+            <button onclick="add(this,'Pasta')">🍝 Pasta</button>
+            <button onclick="add(this,'Rice')">🍚 Rice</button>
+            <button onclick="add(this,'Bread')">🍞 Bread</button>
+            <button onclick="add(this,'Potato')">🥔 Potato</button>
+            <button onclick="add(this,'Noodles')">🍜 Noodles</button>
+            <button onclick="add(this,'Tortilla')">🌮 Tortilla</button>
+            <button onclick="add(this,'Oats')">🥣 Oats</button>
+        </div>
+
+        <div class="category protein">
+            <button onclick="add(this,'Egg')">🥚 Egg</button>
+            <button onclick="add(this,'Paneer')">🧀 Paneer</button>
+            <button onclick="add(this,'Chicken')">🍗 Chicken</button>
+            <button onclick="add(this,'Tofu')">🟫 Tofu</button>
+            <button onclick="add(this,'Beans')">🫘 Beans</button>
+            <button onclick="add(this,'Lentils')">🍲 Lentils</button>
+            <button onclick="add(this,'Fish')">🐟 Fish</button>
+        </div>
+
+        <div class="category extra">
+            <button onclick="add(this,'Garlic')">🧄 Garlic</button>
+            <button onclick="add(this,'Chilli')">🌶 Chilli</button>
+            <button onclick="add(this,'Lemon')">🍋 Lemon</button>
+            <button onclick="add(this,'Olive Oil')">🫒 Olive Oil</button>
+            <button onclick="add(this,'Soy Sauce')">🥢 Soy Sauce</button>
+            <button onclick="add(this,'Honey')">🍯 Honey</button>
+            <button onclick="add(this,'Herbs')">🌿 Herbs</button>
+            <button onclick="add(this,'Pepper')">🧂 Pepper</button>
+        </div>
+
+    </div>
+
+    <button class="generate" onclick="generate()">Generate Recipe ✨</button>
+
+    <div id="recipe" class="recipe"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
